@@ -30,7 +30,7 @@ export function SkillsSection() {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.1 }}
-              className="text-5xl md:text-6xl font-black text-white tracking-tighter mb-6"
+              className="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-tight sm:tracking-tighter mb-6"
               style={{ fontFamily: "var(--font-syne, Syne, sans-serif)" }}
             >
               Skills &amp;<br />

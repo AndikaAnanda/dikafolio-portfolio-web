@@ -26,7 +26,7 @@ export function ContactSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.1 }}
-          className="text-6xl md:text-8xl font-black text-white tracking-tighter mb-6"
+          className="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-tight sm:tracking-tighter mb-6"
           style={{ fontFamily: "var(--font-syne, Syne, sans-serif)" }}
         >
           Let&apos;s Build
@@ -46,7 +46,7 @@ export function ContactSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.2 }}
-          className="text-gray-400 text-lg max-w-xl mx-auto mb-12"
+          className="text-gray-400 text-base sm:text-lg max-w-xl mx-auto mb-12"
         >
           Punya project yang menarik? Saya selalu terbuka untuk kolaborasi dan peluang baru.
           Mari wujudkan ide Anda menjadi kenyataan.

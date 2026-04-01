@@ -31,7 +31,7 @@ export function ProjectsSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ delay: 0.1 }}
-            className="text-5xl md:text-7xl font-black text-white tracking-tighter mb-4"
+            className="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-tight sm:tracking-tighter mb-4"
             style={{ fontFamily: "var(--font-syne, Syne, sans-serif)" }}
           >
             Projects
@@ -41,7 +41,7 @@ export function ProjectsSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ delay: 0.2 }}
-            className="text-gray-500 text-lg max-w-xl mx-auto"
+            className="text-gray-500 text-base sm:text-lg max-w-xl mx-auto"
           >
             Beberapa karya terbaik yang mencerminkan keahlian dalam pengembangan web.
           </motion.p>

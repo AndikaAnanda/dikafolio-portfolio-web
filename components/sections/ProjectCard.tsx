@@ -105,7 +105,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         </div>
 
         {/* Stats */}
-        <div className={cn(project.featured ? "flex flex-col gap-3 min-w-[200px]" : "grid grid-cols-3 gap-3")}>
+        <div className={cn(project.featured ? "flex flex-col gap-3 min-w-[200px]" : "grid sm:grid-cols-3 gap-3")}>
           {project.stats.map((stat, i) => (
             <motion.div
               key={stat.label}

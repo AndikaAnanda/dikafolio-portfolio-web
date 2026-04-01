@@ -32,7 +32,7 @@ export function HeroSection() {
 
       <motion.div
         style={{ y, opacity }}
-        className="relative z-10 max-w-5xl mx-auto px-6 text-center pb-40"
+        className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 text-center pb-40"
       >
         {/* Badge */}
         <motion.div
@@ -61,7 +61,7 @@ export function HeroSection() {
             >
               {word === "Ananda" ? (
                 <span
-                  className="block text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter"
+                  className="block text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-black tracking-tight sm:tracking-tighter"
                   style={{
                     fontFamily: "var(--font-syne, Syne, sans-serif)",
                     background: "linear-gradient(135deg, #a855f7, #6366f1, #06b6d4)",
@@ -73,7 +73,7 @@ export function HeroSection() {
                 </span>
               ) : (
                 <h1
-                  className="text-6xl md:text-8xl lg:text-9xl font-black text-white tracking-tighter"
+                  className="text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-black text-white tracking-tight sm:tracking-tighter"
                   style={{ fontFamily: "var(--font-syne, Syne, sans-serif)", lineHeight: 1.05 }}
                 >
                   {word}
@@ -88,7 +88,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.8 }}
-          className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed"
+          className="text-gray-400 text-base sm:text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed px-2"
         >
           Seorang Full-Stack Developer dengan{" "}
           <span className="text-white font-medium">2+ tahun pengalaman</span> membangun

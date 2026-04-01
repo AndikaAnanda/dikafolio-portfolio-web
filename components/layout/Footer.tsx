@@ -31,7 +31,7 @@ export function Footer() {
       </div>
 
       <p className="text-gray-600 text-sm">
-        &copy; {new Date().getFullYear()} dikafolio. Crafted with &#10084;&#65039; and lots of matcha.
+        &copy; {new Date().getFullYear()}. dikafolio. Crafted with &#10084;&#65039; and lots of matcha.
       </p>
 
       {/* Social */}
