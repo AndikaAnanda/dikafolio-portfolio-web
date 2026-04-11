@@ -18,6 +18,7 @@ export interface Project {
   live: string;
   featured: boolean;
   emoji: string;
+  image?: string;
 }
 
 export interface Skill {

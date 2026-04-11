@@ -34,7 +34,7 @@ export const PROJECTS: Project[] = [
       { label: "Orders/day", value: "1+"   },
       { label: "Uptime",     value: "99.9%" },
     ],
-    github: "#", live: "https://ukaiplus.com", featured: true, emoji: "🎓",
+    github: "#", live: "https://ukaiplus.com", featured: true, emoji: "🎓", image: "/projects/ukaiplus.jpeg",
   },
   {
     id: 2,
@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
       { label: "Visitors/day", value: "10+"   },
       { label: "Uptime",     value: "99.9%" },
     ],
-    github: "#", live: "#", featured: true, emoji: "🏢",
+    github: "#", live: "https://magnatp.com", featured: true, emoji: "🏢", image: "/projects/magnatp.jpeg",
   },
   {
     id: 3,
@@ -65,7 +65,7 @@ export const PROJECTS: Project[] = [
       { label: "Latency", value: "<50ms" },
       { label: "Uptime", value: "99.9%" },
     ],
-    github: "#", live: "https://sso.lldikti9.id", featured: false, emoji: "🔐",
+    github: "#", live: "https://sso.lldikti9.id", featured: false, emoji: "🔐", image: "/projects/sso.png",
   },
   {
     id: 4,
@@ -79,7 +79,7 @@ export const PROJECTS: Project[] = [
     stats: [
       { label: "Uptime", value: "99.9%" },
     ],
-    github: "#", live: "#", featured: false, emoji: "✨",
+    github: "#", live: "https://leonelcluster.com", featured: false, emoji: "✨", image: "/projects/leonelcluster.jpeg",
   },
 ];
 
